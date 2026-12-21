@@ -100,7 +100,7 @@ function MapEventHandler({ onMapMove, mapRef }) {
 const ClientMap = forwardRef(({ clients }, ref) => {
   const mapRef = useRef();
   const [currentArea, setCurrentArea] = useState("岡山市周辺");
-  const [zoomLevel, setZoomLevel] = useState(14);
+  const [zoomLevel, setZoomLevel] = useState(11);
   const [routeMode, setRouteMode] = useState(false);
   const [selectedClients, setSelectedClients] = useState([]);
   const [showRouteModal, setShowRouteModal] = useState(false);
@@ -257,7 +257,7 @@ const ClientMap = forwardRef(({ clients }, ref) => {
       
       <MapContainer 
         center={[34.660409, 133.898241]} 
-        zoom={14} 
+        zoom={11} 
         scrollWheelZoom={true} 
         style={{ height: "100vh", width: "100%" }}
         ref={mapRef}
