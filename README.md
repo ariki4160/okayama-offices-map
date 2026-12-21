@@ -29,18 +29,18 @@ npm run build    # build/ に出力
 
 別の地域・用途で使う場合は、`src/config.js`（アプリ名・出典）と元データのCSVを差し替えます。
 
-## デプロイ（Cloudflare）
-GitHub リポジトリを Cloudflare に連携します。配信設定は `wrangler.jsonc`（`build/` を静的サイトとして配信）にあります。
+## デプロイ（Cloudflare Pages）
+公開URL: https://okayama-offices-map.cue-lock.jp/ （`https://okayama-offices-map.pages.dev/` でも表示可）
 
+GitHub リポジトリを Cloudflare Pages に連携します。`main` への push で自動デプロイされます。
 | 項目 | 値 |
 |---|---|
 | 本番ブランチ | `main` |
+| フレームワーク プリセット | なし（Create React App の選択肢がないため手入力）|
 | ビルドコマンド | `npm run build` |
-| デプロイコマンド | `npx wrangler deploy`（Workers Builds の場合）|
+| ビルド出力ディレクトリ | `build` |
 | Node.js | `.node-version`（22）で指定 |
-
-Cloudflare Pages で作成する場合は、ビルド出力ディレクトリを `build` にします（デプロイコマンドは不要）。
-
+独自ドメインは Pages の Custom domains に登録し、DNS 側で `okayama-offices-map` の CNAME を `okayama-offices-map.pages.dev` に向けています。
 ## データの出典
 - 庁舎の住所・電話番号・公式サイト: 各市町村の公式サイト
 - 緯度経度: [国土地理院 住所検索API](https://msearch.gsi.go.jp/address-search/AddressSearch)、一部は [OpenStreetMap](https://www.openstreetmap.org/copyright) の施設位置

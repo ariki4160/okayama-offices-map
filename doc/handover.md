@@ -1,11 +1,13 @@
-# 引き継ぎ（最終更新: 2026-12-07）
+# 引き継ぎ（最終更新: 2026-12-22）
 
 ## 現在の状態
 - アプリのコードとデータ（27庁舎）は作成済みで、`npm run build` は成功する
 - GitHub: https://github.com/ariki4160/okayama-offices-map（公開）に push 済み
-- 公開URL: https://okayama-offices-map.ariki1068.workers.dev/ （Cloudflare Workers Builds。`main` への push で自動デプロイ）
+- 公開URL: https://okayama-offices-map.cue-lock.jp/ （Cloudflare Pages。`main` への push で自動デプロイ。`https://okayama-offices-map.pages.dev/` でも表示可）
+- 独自ドメイン: バリュードメインの `cue-lock.jp` に CNAME（`okayama-offices-map` → `okayama-offices-map.pages.dev`）を設定。ネームサーバーは移管していない
+- 旧 Workers（`*.workers.dev`）は削除済み。`wrangler.jsonc` も削除
 - ライセンス: MIT（LICENSE、著作権表示は ariki4160）
-- 公開URLへのアクセスは確認済み。地図・検索・モバイル表示の詳細確認は未実施
+- 公開URLへのアクセスは確認済み（独自ドメイン含む）。地図・検索・モバイル表示の詳細確認は未実施
 - 作業ディレクトリ: `/home/ariki/src/site/okayama-offices-map`
 
 ## 次にやること
