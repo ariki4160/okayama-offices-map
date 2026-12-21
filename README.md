@@ -29,15 +29,17 @@ npm run build    # build/ に出力
 
 別の地域・用途で使う場合は、`src/config.js`（アプリ名・出典）と元データのCSVを差し替えます。
 
-## デプロイ（Cloudflare Pages）
-Cloudflare Pages で GitHub リポジトリを連携し、次のように設定します。
+## デプロイ（Cloudflare）
+GitHub リポジトリを Cloudflare に連携します。配信設定は `wrangler.jsonc`（`build/` を静的サイトとして配信）にあります。
 
 | 項目 | 値 |
 |---|---|
 | 本番ブランチ | `main` |
 | ビルドコマンド | `npm run build` |
-| ビルド出力ディレクトリ | `build` |
-| 環境変数 | `NODE_VERSION` = `22` |
+| デプロイコマンド | `npx wrangler deploy`（Workers Builds の場合）|
+| Node.js | `.node-version`（22）で指定 |
+
+Cloudflare Pages で作成する場合は、ビルド出力ディレクトリを `build` にします（デプロイコマンドは不要）。
 
 ## データの出典
 - 庁舎の住所・電話番号・公式サイト: 各市町村の公式サイト

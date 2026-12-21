@@ -1,0 +1,9 @@
+{
+  // Cloudflare（Workers Builds）で build/ を静的サイトとして配信する設定
+  "name": "okayama-offices-map",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./build",
+    "not_found_handling": "single-page-application"
+  }
+}
