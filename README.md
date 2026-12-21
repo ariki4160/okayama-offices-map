@@ -47,3 +47,6 @@ Cloudflare Pages で作成する場合は、ビルド出力ディレクトリを
 - 地図: © OpenStreetMap contributors
 
 庁舎の移転や電話番号の変更があり得るため、利用時は各市町村の公式サイトで最新情報を確認してください。
+
+## ライセンス
+ソースコードは [MIT License](LICENSE) です。庁舎データ（`data/offices_source.csv`、`src/data/clients.js`）は各市町村の公式サイトの公開情報と、上記の出典に基づきます。地図データは OpenStreetMap の利用条件（ODbL）に従います。

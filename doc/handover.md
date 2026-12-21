@@ -4,13 +4,13 @@
 - アプリのコードとデータ（27庁舎）は作成済みで、`npm run build` は成功する
 - GitHub: https://github.com/ariki4160/okayama-offices-map（公開）に push 済み
 - 公開URL: https://okayama-offices-map.ariki1068.workers.dev/ （Cloudflare Workers Builds。`main` への push で自動デプロイ）
+- ライセンス: MIT（LICENSE、著作権表示は ariki4160）
 - 公開URLへのアクセスは確認済み。地図・検索・モバイル表示の詳細確認は未実施
 - 作業ディレクトリ: `/home/ariki/src/site/okayama-offices-map`
 
 ## 次にやること
 1. 公開URLで、地図・検索・経路・モバイル表示を確認
 2. 津山市役所の電話番号を公式サイトで確認し、`data/offices_source.csv` に追記
-3. 必要ならライセンス（LICENSE）を追加
 
 ## 注意点
 - `src/data/clients.js` は生成物。直接編集せず、`data/offices_source.csv` を直して `python3 scripts/build_data.py` を実行
