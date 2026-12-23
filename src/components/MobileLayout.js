@@ -50,7 +50,7 @@ function MobileLayout({ clients }) {
             <div style={{ marginBottom: '15px' }}>
               <input
                 type="text"
-                placeholder="クライアント名、読みで検索"
+                placeholder="市町村名、読みで検索"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 style={{
